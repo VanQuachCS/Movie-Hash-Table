@@ -1,0 +1,3 @@
+- Developed a movie database application utilizing a 1,000-bucket hash table to store movie titles, ratings, rating codes, and release years.
+- Implemented a custom hash function with separate chaining utilizing linked lists to handle collisions and support insertion, lookup, and deletion.
+- Parsed movie records from an external file, dynamically allocated memory for records and strings, and freed allocated memory upon program termination.
