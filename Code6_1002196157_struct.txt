@@ -1,0 +1,13 @@
+typedef struct Movie
+{
+    char *title;
+
+    float rating;
+
+    char rating_code;
+
+    int release_year;
+
+    struct Movie *next_ptr;
+}
+MOVIE;

@@ -1,0 +1,30 @@
+The Shawshank Redemption|9.3|R|1994
+The Godfather|9.2|R|1972
+The Dark Knight|9.0|P|2008
+Pulp Fiction|8.9|R|1994
+The Lord of the Rings The Return of the King|9.0|P|2003
+Schindlers List|9.0|R|1993
+Forrest Gump|8.8|P|1994
+Fight Club|8.8|R|1999
+Inception|8.8|P|2010
+The Matrix|8.7|R|1999
+Goodfellas|8.7|R|1990
+The Silence of the Lambs|8.6|R|1991
+Saving Private Ryan|8.6|R|1998
+Interstellar|8.7|P|2014
+Gladiator|8.5|R|2000
+The Green Mile|8.6|R|1999
+The Prestige|8.5|P|2006
+Whiplash|8.5|R|2014
+The Departed|8.5|R|2006
+Parasite|8.5|R|2019
+The Lion King|8.5|G|1994
+Toy Story|8.3|G|1995
+Finding Nemo|8.2|G|2003
+Up|8.3|G|2009
+Coco|8.4|G|2017
+Inside Out|8.1|G|2015
+Jurassic Park|8.2|P|1993
+Back to the Future|8.5|P|1985
+Spider Man|7.4|P|2002
+Iron Man|7.9|P|2008
